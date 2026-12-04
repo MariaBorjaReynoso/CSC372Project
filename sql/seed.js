@@ -56,7 +56,7 @@ async function seedDatabase() {
       );
     }
 
-    console.log('SubWatch database seeded successfully!');
+    console.log('TabbyTrack database seeded successfully!');
   } catch (err) {
     console.error('Error seeding database:', err);
   } finally {
