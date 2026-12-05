@@ -3,8 +3,7 @@
   Date: 12.04.2026
   CSC 372-01
 
-  Controller for TabbyTrack subscriptions CRUD endpoints and external
-  Frankfurter currency exchange rate lookup.
+  Controller for TabbyTrack subscriptions CRUD endpoints and external API calls.
 */
 
 const subModel = require('../models/sub-model');

@@ -3,7 +3,7 @@
   Date: 12.04.2026
   CSC 372-01
 
-  Client-side JavaScript for TabbyTrack. Handles login, subscription CRUD,
+  Client side JavaScript for TabbyTrack. Handles login, subscription CRUD,
   totals calculation, and live currency conversion.
 */
 
